@@ -23,7 +23,7 @@ VS Code에서 AI의 도움을 받아 기존 코드를 점검했습니다. 강도
 
 - 로컬 미리보기: `http://127.0.0.1:5212/`
 - Netlify 배포 URL: 아직 배포하지 않음
-- GitHub Pages 배포 URL: 아직 배포하지 않음
+- GitHub Pages 배포 URL: https://hunhoonhun.github.io/26-w12-password/
 
 ## 나만의 확장 기능
 
@@ -34,3 +34,4 @@ VS Code에서 AI의 도움을 받아 기존 코드를 점검했습니다. 강도
 - `npm run build`: 통과
 - `npm run lint`: 실행 환경의 Application Control 정책이 Oxlint 실행 파일을 차단해 완료하지 못함
 - 브라우저에서 보안 난수 생성 및 HIBP k-익명성 요청 확인
+- GitHub Pages에서 화면 제공 확인; Netlify 이중 배포는 아직 완료하지 않음
